@@ -67,9 +67,7 @@ export function AdminPanel() {
                 />
               </button>
               <div>
-                <h1 className="text-2xl font-bold" style={{ fontFamily: 'Raleway, sans-serif' }}>
-                  AMI Awards Admin
-                </h1>
+                
                 <p className="text-sm text-muted-foreground">Content Management Dashboard</p>
               </div>
             </div>

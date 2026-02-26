@@ -124,7 +124,7 @@ export function Login() {
               <div className="w-full border-t border-gray-200"></div>
             </div>
             <div className="relative flex justify-center text-xs uppercase">
-              <span className="bg-white px-2 text-muted-foreground">Our social media</span>
+              <span className="bg-white px-2 text-muted-foreground">OR social media</span>
             </div>
           </div>
 
@@ -172,14 +172,14 @@ export function Login() {
         </div>
 
         {/* Demo Accounts */}
-        <div className="mt-6 p-4 bg-white/50 backdrop-blur rounded-2xl border border-gray-200">
+       {/*  <div className="mt-6 p-4 bg-white/50 backdrop-blur rounded-2xl border border-gray-200">
           <p className="text-xs font-semibold text-muted-foreground mb-2">Demo Accounts:</p>
           <div className="space-y-1 text-xs text-muted-foreground">
             <p>Admin: admin@ami.com / admin123</p>
             <p>Artist: artist@ami.com / artist123</p>
             <p>Voter: voter@ami.com / voter123</p>
           </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );
