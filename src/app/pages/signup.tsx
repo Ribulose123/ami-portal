@@ -243,7 +243,7 @@ export function Signup() {
                     <div className="w-full border-t border-gray-200"></div>
                   </div>
                   <div className="relative flex justify-center text-xs uppercase">
-                    <span className="bg-white px-2 text-muted-foreground"> OR social media</span>
+                    <span className="bg-white px-2 text-muted-foreground"> OR</span>
                   </div>
                 </div>
 

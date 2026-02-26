@@ -163,6 +163,7 @@ export function AdminPanel() {
                     <TableHead>Artist</TableHead>
                     <TableHead>Song Title</TableHead>
                     <TableHead>Category</TableHead>
+                    <TableHead>Level of Entry</TableHead>
                     <TableHead>Status</TableHead>
                     <TableHead>Submitted</TableHead>
                     <TableHead className="text-right">Actions</TableHead>
@@ -175,6 +176,9 @@ export function AdminPanel() {
                       <TableCell>{submission.songTitle}</TableCell>
                       <TableCell className="capitalize">
                         {submission.category.replace(/-/g, ' ')}
+                      </TableCell>
+                      <TableCell>
+                        {submission.levelOfEntry}
                       </TableCell>
                       <TableCell>
                         {submission.status === 'under_review' && (
@@ -312,6 +316,11 @@ export function AdminPanel() {
               <div>
                 <div className="text-sm font-semibold text-muted-foreground mb-1">Category</div>
                 <div className="capitalize">{selectedSubmission.category.replace(/-/g, ' ')}</div>
+              </div>
+
+              <div>
+                <div className="text-sm font-semibold text-muted-foreground mb-1">Level of Entry</div>
+                <div>{selectedSubmission.levelOfEntry}</div>
               </div>
 
               <div>
