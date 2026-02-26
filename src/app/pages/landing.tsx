@@ -10,11 +10,13 @@ export function Landing() {
       {/* Header */}
       <header className="container mx-auto px-4 py-6">
         <div className="flex items-center justify-between">
-          <img 
-            src="/image/AMI_2026_Logo.png" 
-            alt="AMI Awards" 
-            className="h-10 object-contain"
-          />
+          <button onClick={() => navigate('/')}>
+            <img 
+              src="/image/AMI_2026_Logo.png" 
+              alt="AMI Awards" 
+              className="h-10 object-contain cursor-pointer"
+            />
+          </button>
           <div className="flex gap-4">
             <Button
               variant="ghost"

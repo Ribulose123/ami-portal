@@ -27,11 +27,13 @@ export function ForgotPassword() {
       <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-red-50 flex items-center justify-center p-4">
         <div className="w-full max-w-md">
           <div className="text-center mb-8">
-            <img 
-              src="/image/AMI_2026_Logo.png" 
-              alt="AMI Awards" 
-              className="h-16 mx-auto mb-4 object-contain"
-            />
+            <button onClick={() => navigate('/')} className="block mx-auto mb-4">
+              <img 
+                src="/image/AMI_2026_Logo.png" 
+                alt="AMI Awards" 
+                className="h-16 mx-auto object-contain cursor-pointer"
+              />
+            </button>
           </div>
 
           <div className="bg-white rounded-3xl p-8 shadow-sm border border-gray-200 text-center">
@@ -60,11 +62,13 @@ export function ForgotPassword() {
     <div className="min-h-screen bg-gradient-to-br from-purple-50 via-white to-red-50 flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
-          <img 
-            src="/image/AMI_2026_Logo.png" 
-            alt="AMI Awards" 
-            className="h-16 mx-auto mb-4 object-contain"
-          />
+          <button onClick={() => navigate('/')} className="block mx-auto mb-4">
+            <img 
+              src="/image/AMI_2026_Logo.png" 
+              alt="AMI Awards" 
+              className="h-16 mx-auto object-contain cursor-pointer"
+            />
+          </button>
           <p className="text-muted-foreground">Reset your password</p>
         </div>
 

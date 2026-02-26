@@ -9,11 +9,13 @@ export function RoleSelection() {
       <div className="w-full max-w-4xl">
         {/* Logo & Header */}
         <div className="text-center mb-12">
-          <img 
-            src="/image/AMI_2026_Logo.png" 
-            alt="AMI Awards" 
-            className="h-20 mx-auto mb-4 object-contain"
-          />
+          <button onClick={() => navigate('/')} className="block mx-auto mb-4">
+            <img 
+              src="/image/AMI_2026_Logo.png" 
+              alt="AMI Awards" 
+              className="h-20 mx-auto object-contain cursor-pointer"
+            />
+          </button>
           <p className="text-lg text-muted-foreground">Vote. Nominate. Celebrate African Excellence.</p>
         </div>
 

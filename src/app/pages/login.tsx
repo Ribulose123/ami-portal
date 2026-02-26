@@ -45,11 +45,13 @@ export function Login() {
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-8">
-          <img 
-            src="/image/AMI_2026_Logo.png" 
-            alt="AMI Awards" 
-            className="h-16 mx-auto mb-4 object-contain"
-          />
+          <button onClick={() => navigate('/')} className="block mx-auto mb-4">
+            <img 
+              src="/image/AMI_2026_Logo.png" 
+              alt="AMI Awards" 
+              className="h-16 mx-auto object-contain cursor-pointer"
+            />
+          </button>
           <p className="text-muted-foreground">Sign in to your account</p>
         </div>
 

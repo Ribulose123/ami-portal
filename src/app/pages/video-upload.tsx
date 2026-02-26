@@ -104,13 +104,22 @@ export function VideoUpload() {
       {/* Header */}
       <header className="bg-white border-b border-gray-200">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-          <button
-            onClick={() => navigate('/artist/dashboard')}
-            className="flex items-center text-muted-foreground hover:text-foreground"
-          >
-            <ChevronLeft className="w-5 h-5 mr-1" />
-            Back to Dashboard
-          </button>
+          <div className="flex items-center justify-between">
+            <button onClick={() => navigate('/')}>
+              <img 
+                src="/image/AMI_2026_Logo.png" 
+                alt="AMI Awards" 
+                className="h-10 object-contain cursor-pointer"
+              />
+            </button>
+            <button
+              onClick={() => navigate('/artist/dashboard')}
+              className="flex items-center text-muted-foreground hover:text-foreground"
+            >
+              <ChevronLeft className="w-5 h-5 mr-1" />
+              Back to Dashboard
+            </button>
+          </div>
         </div>
       </header>
 
@@ -198,6 +207,21 @@ export function VideoUpload() {
               />
             </div>
 
+            {/* Level of Entry */}
+            <div className="space-y-2">
+              <Label htmlFor="levelOfEntry">Level of entry</Label>
+              <Select value={formData.levelOfEntry} onValueChange={(value) => setFormData({ ...formData, levelOfEntry: value })}>
+                <SelectTrigger className="h-11 rounded-xl">
+                  <SelectValue placeholder="Select level of entry" />
+                </SelectTrigger>
+                <SelectContent>
+                  <SelectItem value="National">National</SelectItem>
+                  <SelectItem value="Regional">Regional</SelectItem>
+                  <SelectItem value="Continental">Continental</SelectItem>
+                </SelectContent>
+              </Select>
+            </div>
+
             {/* Category */}
             <div className="space-y-2">
               <Label htmlFor="category">Category</Label>
@@ -211,21 +235,6 @@ export function VideoUpload() {
                       {cat.name}
                     </SelectItem>
                   ))}
-                </SelectContent>
-              </Select>
-            </div>
-
-            {/* Level of Entry */}
-            <div className="space-y-2">
-              <Label htmlFor="levelOfEntry">Level of entry</Label>
-              <Select value={formData.levelOfEntry} onValueChange={(value) => setFormData({ ...formData, levelOfEntry: value })}>
-                <SelectTrigger className="h-11 rounded-xl">
-                  <SelectValue placeholder="Select level of entry" />
-                </SelectTrigger>
-                <SelectContent>
-                  <SelectItem value="National">National</SelectItem>
-                  <SelectItem value="Regional">Regional</SelectItem>
-                  <SelectItem value="Continental">Continental</SelectItem>
                 </SelectContent>
               </Select>
             </div>

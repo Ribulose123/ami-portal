@@ -58,11 +58,20 @@ export function AdminPanel() {
       <header className="bg-white border-b border-gray-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center justify-between">
-            <div>
-              <h1 className="text-2xl font-bold" style={{ fontFamily: 'Raleway, sans-serif' }}>
-                AMI Awards Admin
-              </h1>
-              <p className="text-sm text-muted-foreground">Content Management Dashboard</p>
+            <div className="flex items-center gap-4">
+              <button onClick={() => navigate('/')}>
+                <img 
+                  src="/image/AMI_2026_Logo.png" 
+                  alt="AMI Awards" 
+                  className="h-10 object-contain cursor-pointer"
+                />
+              </button>
+              <div>
+                <h1 className="text-2xl font-bold" style={{ fontFamily: 'Raleway, sans-serif' }}>
+                  AMI Awards Admin
+                </h1>
+                <p className="text-sm text-muted-foreground">Content Management Dashboard</p>
+              </div>
             </div>
             <Button
               variant="ghost"
